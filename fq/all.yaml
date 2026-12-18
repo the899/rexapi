@@ -95,6 +95,11 @@ proxies:
   udp: true
   password: leD92uEJsHmAHlxIz8I0Tg==:NTc0ODh8OTRiMjNiNTAtOA==
   cipher: 2022-blake3-aes-128-gcm
+  smux:
+    enabled: true
+    protocol: h2mux
+    max-connections: 4
+    min-streams: 2
 - name: BGP智能路由-日本02-流媒体AI-ss-x2
   type: ss
   server: waizhigongwang.newblossom.cn
@@ -102,6 +107,11 @@ proxies:
   udp: true
   password: leD92uEJsHmAHlxIz8I0Tg==:NTc0ODh8OTRiMjNiNTAtOA==
   cipher: 2022-blake3-aes-128-gcm
+  smux:
+    enabled: true
+    protocol: h2mux
+    max-connections: 4
+    min-streams: 2
 - name: BGP智能路由-日本03-流媒体AI-ss-x2
   type: ss
   server: waizhigongwang.newblossom.cn
@@ -109,6 +119,11 @@ proxies:
   udp: true
   password: leD92uEJsHmAHlxIz8I0Tg==:NTc0ODh8OTRiMjNiNTAtOA==
   cipher: 2022-blake3-aes-128-gcm
+  smux:
+    enabled: true
+    protocol: h2mux
+    max-connections: 4
+    min-streams: 2
 - name: BGP智能路由-日本04-流媒体AI-ss-x2
   type: ss
   server: waizhigongwang.newblossom.cn
@@ -116,6 +131,11 @@ proxies:
   udp: true
   password: leD92uEJsHmAHlxIz8I0Tg==:NTc0ODh8OTRiMjNiNTAtOA==
   cipher: 2022-blake3-aes-128-gcm
+  smux:
+    enabled: true
+    protocol: h2mux
+    max-connections: 4
+    min-streams: 2
 - name: BGP智能路由-日本05-流媒体AI-ss-x2
   type: ss
   server: waizhigongwang.newblossom.cn
@@ -123,6 +143,11 @@ proxies:
   udp: true
   password: leD92uEJsHmAHlxIz8I0Tg==:NTc0ODh8OTRiMjNiNTAtOA==
   cipher: 2022-blake3-aes-128-gcm
+  smux:
+    enabled: true
+    protocol: h2mux
+    max-connections: 4
+    min-streams: 2
 - name: BGP智能路由-日本06-流媒体AI-ss-x2
   type: ss
   server: waizhigongwang.newblossom.cn
@@ -130,6 +155,11 @@ proxies:
   udp: true
   password: leD92uEJsHmAHlxIz8I0Tg==:NTc0ODh8OTRiMjNiNTAtOA==
   cipher: 2022-blake3-aes-128-gcm
+  smux:
+    enabled: true
+    protocol: h2mux
+    max-connections: 4
+    min-streams: 2
 - name: BGP智能路由-日本07-流媒体AI-ss-x2
   type: ss
   server: waizhigongwang.newblossom.cn
@@ -137,6 +167,11 @@ proxies:
   udp: true
   password: leD92uEJsHmAHlxIz8I0Tg==:NTc0ODh8OTRiMjNiNTAtOA==
   cipher: 2022-blake3-aes-128-gcm
+  smux:
+    enabled: true
+    protocol: h2mux
+    max-connections: 4
+    min-streams: 2
 - name: BGP智能路由-日本08-流媒体AI-ss-x2
   type: ss
   server: waizhigongwang.newblossom.cn
@@ -144,6 +179,11 @@ proxies:
   udp: true
   password: leD92uEJsHmAHlxIz8I0Tg==:NTc0ODh8OTRiMjNiNTAtOA==
   cipher: 2022-blake3-aes-128-gcm
+  smux:
+    enabled: true
+    protocol: h2mux
+    max-connections: 4
+    min-streams: 2
 - name: BGP智能路由-日本09-流媒体AI-ss-x2
   type: ss
   server: waizhigongwang.newblossom.cn
@@ -151,6 +191,11 @@ proxies:
   udp: true
   password: leD92uEJsHmAHlxIz8I0Tg==:NTc0ODh8OTRiMjNiNTAtOA==
   cipher: 2022-blake3-aes-128-gcm
+  smux:
+    enabled: true
+    protocol: h2mux
+    max-connections: 4
+    min-streams: 2
 - name: BGP智能路由-日本10-流媒体AI-ss-x2
   type: ss
   server: waizhigongwang.newblossom.cn
@@ -158,6 +203,11 @@ proxies:
   udp: true
   password: leD92uEJsHmAHlxIz8I0Tg==:NTc0ODh8OTRiMjNiNTAtOA==
   cipher: 2022-blake3-aes-128-gcm
+  smux:
+    enabled: true
+    protocol: h2mux
+    max-connections: 4
+    min-streams: 2
 - name: BGP智能路由-美国01-流媒体AI-ss-x2
   type: ss
   server: waizhigongwang.newblossom.cn
